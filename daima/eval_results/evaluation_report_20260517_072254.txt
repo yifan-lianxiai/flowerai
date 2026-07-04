@@ -1,0 +1,253 @@
+花卉识别模型 —— 分类评估报告
+生成时间  : 2026-05-17 07:24:38
+模型路径  : D:\Flowerai\daima\flower_model_2k.h5
+测试集    : D:\Flowerai\daima\dataset_2k\test
+样本总数  : 816
+======================================================================
+
+测试集 Loss (evaluate) : 1.259605
+测试集 Acc (evaluate)  : 0.958333
+Top-1 准确率 : 0.9583 (95.83%)
+Top-3 准确率 : 0.9902 (99.02%)
+Top-5 准确率 : 0.9939 (99.39%)
+宏平均  P/R/F1 : 0.9641 / 0.9583 / 0.9578
+加权平均 P/R/F1 : 0.9641 / 0.9583 / 0.9578
+最差 10 类平均准确率 : 0.7500
+混淆矩阵 .npy : D:\Flowerai\daima\eval_results\confusion_matrix_20260517_072254.npy
+混淆矩阵图   : D:\Flowerai\daima\eval_results\confusion_matrix_normalized_20260517_072254.png
+
+======================================================================
+各花卉类别准确率排名（从高到低）
+======================================================================
+排名    类别(中文)       类别(英文)                                 样本数       准确率
+----------------------------------------------------------------------
+1     高山刺芹         alpine_sea_holly                         8   100.00%
+2     红掌花          anthurium                                8   100.00%
+3     菜蓟           artichoke                                8   100.00%
+4     球苔           ball_moss                                8   100.00%
+5     气球花          balloon_flower                           8   100.00%
+6     芭比顿雏菊        barbeton_daisy                           8   100.00%
+7     蜜蜂花          bee_balm                                 8   100.00%
+8     天堂鸟花         bird_of_paradise                         8   100.00%
+9     兰达夫主教        bishop_of_llandaff                       8   100.00%
+10    黑眼苏珊         black-eyed_susan                         8   100.00%
+11    黑莓百合         blackberry_lily                          8   100.00%
+12    毯花           blanket_flower                           8   100.00%
+13    波莱罗深蓝        bolero_deep_blue                         8   100.00%
+14    凤梨科          bromelia                                 8   100.00%
+15    毛茛           buttercup                                8   100.00%
+16    加州罂粟         californian_poppy                        8   100.00%
+17    山茶花          camellia                                 8   100.00%
+18    好望角花         cape_flower                              8   100.00%
+19    康乃馨          carnation                                8   100.00%
+20    穗序虎头蕉        cautleya_spicata                         8   100.00%
+21    蒲公英          common_dandelion                         8   100.00%
+22    虞美人          corn_poppy                               8   100.00%
+23    水仙花          daffodil                                 8   100.00%
+24    沙漠玫瑰         desert-rose                              8   100.00%
+25    金盏花          english_marigold                         8   100.00%
+26    火百合          fire_lily                                8   100.00%
+27    毛地黄          foxglove                                 8   100.00%
+28    鸡蛋花          frangipani                               8   100.00%
+29    贝母           fritillary                               8   100.00%
+30    勋章菊          gazania                                  8   100.00%
+31    天竺葵          geranium                                 8   100.00%
+32    白鹤芋          giant_white_arum_lily                    8   100.00%
+33    球花           globe-flower                             8   100.00%
+34    蓝刺头          globe_thistle                            8   100.00%
+35    葡萄风信子        grape_hyacinth                           8   100.00%
+36    大星芹          great_masterwort                         8   100.00%
+37    硬叶兜兰         hard-leaved_pocket_orchid                8   100.00%
+38    朱顶红          hippeastrum                              8   100.00%
+39    秋牡丹          japanese_anemone                         8   100.00%
+40    帝王花          king_protea                              8   100.00%
+41    荷花           lotus                                    8   100.00%
+42    玉兰花          magnolia                                 8   100.00%
+43    锦葵           mallow                                   8   100.00%
+44    万寿菊          marigold                                 8   100.00%
+45    墨西哥紫菀        mexican_aster                            8   100.00%
+46    墨西哥矮牵牛       mexican_petunia                          8   100.00%
+47    乌头           monkshood                                8   100.00%
+48    月兰           moon_orchid                              8   100.00%
+49    牵牛花          morning_glory                            8   100.00%
+50    橙色大丽花        orange_dahlia                            8   100.00%
+51    非洲雏菊         osteospermum                             8   100.00%
+52    春白菊          oxeye_daisy                              8   100.00%
+53    西番莲          passion_flower                           8   100.00%
+54    天竺葵属         pelargonium                              8   100.00%
+55    针垫花          pincushion_flower                        8   100.00%
+56    粉黄大丽花        pink-yellow_dahlia_                      8   100.00%
+57    一品红          poinsettia                               8   100.00%
+58    威尔士王子羽       prince_of_wales_feathers                 8   100.00%
+59    紫锥花          purple_coneflower                        8   100.00%
+60    红姜花          red_ginger                               8   100.00%
+61    玫瑰           rose                                     8   100.00%
+62    红唇卡特兰        ruby-lipped_cattleya                     8   100.00%
+63    暹罗郁金香        siam_tulip                               8   100.00%
+64    银叶菊          silverbush                               8   100.00%
+65    金鱼草          snapdragon                               8   100.00%
+66    蓟花           spear_thistle                            8   100.00%
+67    无茎龙胆         stemless_gentian                         8   100.00%
+68    向日葵          sunflower                                8   100.00%
+69    剑兰           sword_lily                               8   100.00%
+70    曼陀罗          thorn_apple                              8   100.00%
+71    卷丹           tiger_lily                               8   100.00%
+72    蟾蜍百合         toad_lily                                8   100.00%
+73    树锦葵          tree_mallow                              8   100.00%
+74    树罂粟          tree_poppy                               8   100.00%
+75    睡莲           water_lily                               8   100.00%
+76    水芹           watercress                               8   100.00%
+77    三色堇          wild_pansy                               8   100.00%
+78    黄鸢尾          yellow_iris                              8   100.00%
+79    杜鹃花          azalea                                   8    87.50%
+80    鸢尾花          bearded_iris                             8    87.50%
+81    三角梅          bougainvillea                            8    87.50%
+82    风铃草          canterbury_bells                         8    87.50%
+83    铁线莲          clematis                                 8    87.50%
+84    款冬           colts_foot                               8    87.50%
+85    耧斗菜          columbine                                8    87.50%
+86    山桃草          gaura                                    8    87.50%
+87    木槿           hibiscus                                 8    87.50%
+88    圣诞玫瑰         lenten_rose                              8    87.50%
+89    黑种草          love_in_the_mist                         8    87.50%
+90    矮牵牛          petunia                                  8    87.50%
+91    粉色报春花        pink_primrose                            8    87.50%
+92    报春花          primula                                  8    87.50%
+93    番红花          spring_crocus                            8    87.50%
+94    美洲石竹         sweet_william                            8    87.50%
+95    凌霄花          trumpet_creeper                          8    87.50%
+96    银莲花          windflower                               8    87.50%
+97    美人蕉          canna_lily                               8    75.00%
+98    六出花          peruvian_lily                            8    75.00%
+99    香豌豆          sweet_pea                                8    75.00%
+100   仙客来          cyclamen                                 8    62.50%
+101   桂竹香          wallflower                               8    62.50%
+102   天蓝绣球         garden_phlox                             8    50.00%
+
+======================================================================
+准确率最低的 10 个类别
+======================================================================
+类别(英文)                              类别(中文)            准确率
+----------------------------------------------------------
+garden_phlox                        天蓝绣球           50.00%
+cyclamen                            仙客来            62.50%
+wallflower                          桂竹香            62.50%
+canna_lily                          美人蕉            75.00%
+peruvian_lily                       六出花            75.00%
+sweet_pea                           香豌豆            75.00%
+canterbury_bells                    风铃草            87.50%
+azalea                              杜鹃花            87.50%
+columbine                           耧斗菜            87.50%
+lenten_rose                         圣诞玫瑰           87.50%
+
+======================================================================
+各类别详细报告（精确率 / 召回率 / F1-score）
+======================================================================
+                           precision    recall  f1-score   support
+
+         alpine_sea_holly       1.00      1.00      1.00         8
+                anthurium       1.00      1.00      1.00         8
+                artichoke       1.00      1.00      1.00         8
+                   azalea       0.70      0.88      0.78         8
+                ball_moss       1.00      1.00      1.00         8
+           balloon_flower       1.00      1.00      1.00         8
+           barbeton_daisy       1.00      1.00      1.00         8
+             bearded_iris       1.00      0.88      0.93         8
+                 bee_balm       1.00      1.00      1.00         8
+         bird_of_paradise       1.00      1.00      1.00         8
+       bishop_of_llandaff       1.00      1.00      1.00         8
+         black-eyed_susan       1.00      1.00      1.00         8
+          blackberry_lily       1.00      1.00      1.00         8
+           blanket_flower       1.00      1.00      1.00         8
+         bolero_deep_blue       1.00      1.00      1.00         8
+            bougainvillea       1.00      0.88      0.93         8
+                 bromelia       1.00      1.00      1.00         8
+                buttercup       0.80      1.00      0.89         8
+        californian_poppy       0.89      1.00      0.94         8
+                 camellia       0.80      1.00      0.89         8
+               canna_lily       0.86      0.75      0.80         8
+         canterbury_bells       1.00      0.88      0.93         8
+              cape_flower       1.00      1.00      1.00         8
+                carnation       1.00      1.00      1.00         8
+         cautleya_spicata       1.00      1.00      1.00         8
+                 clematis       1.00      0.88      0.93         8
+               colts_foot       1.00      0.88      0.93         8
+                columbine       0.88      0.88      0.88         8
+         common_dandelion       1.00      1.00      1.00         8
+               corn_poppy       1.00      1.00      1.00         8
+                 cyclamen       1.00      0.62      0.77         8
+                 daffodil       0.67      1.00      0.80         8
+              desert-rose       0.89      1.00      0.94         8
+         english_marigold       1.00      1.00      1.00         8
+                fire_lily       1.00      1.00      1.00         8
+                 foxglove       1.00      1.00      1.00         8
+               frangipani       0.89      1.00      0.94         8
+               fritillary       1.00      1.00      1.00         8
+             garden_phlox       1.00      0.50      0.67         8
+                    gaura       0.88      0.88      0.88         8
+                  gazania       1.00      1.00      1.00         8
+                 geranium       1.00      1.00      1.00         8
+    giant_white_arum_lily       1.00      1.00      1.00         8
+             globe-flower       1.00      1.00      1.00         8
+            globe_thistle       1.00      1.00      1.00         8
+           grape_hyacinth       1.00      1.00      1.00         8
+         great_masterwort       1.00      1.00      1.00         8
+hard-leaved_pocket_orchid       1.00      1.00      1.00         8
+                 hibiscus       0.88      0.88      0.88         8
+              hippeastrum       1.00      1.00      1.00         8
+         japanese_anemone       1.00      1.00      1.00         8
+              king_protea       1.00      1.00      1.00         8
+              lenten_rose       1.00      0.88      0.93         8
+                    lotus       0.80      1.00      0.89         8
+         love_in_the_mist       1.00      0.88      0.93         8
+                 magnolia       1.00      1.00      1.00         8
+                   mallow       0.80      1.00      0.89         8
+                 marigold       0.89      1.00      0.94         8
+            mexican_aster       1.00      1.00      1.00         8
+          mexican_petunia       0.80      1.00      0.89         8
+                monkshood       1.00      1.00      1.00         8
+              moon_orchid       0.89      1.00      0.94         8
+            morning_glory       1.00      1.00      1.00         8
+            orange_dahlia       1.00      1.00      1.00         8
+             osteospermum       1.00      1.00      1.00         8
+              oxeye_daisy       1.00      1.00      1.00         8
+           passion_flower       1.00      1.00      1.00         8
+              pelargonium       1.00      1.00      1.00         8
+            peruvian_lily       1.00      0.75      0.86         8
+                  petunia       1.00      0.88      0.93         8
+        pincushion_flower       0.89      1.00      0.94         8
+      pink-yellow_dahlia_       1.00      1.00      1.00         8
+            pink_primrose       0.88      0.88      0.88         8
+               poinsettia       1.00      1.00      1.00         8
+                  primula       1.00      0.88      0.93         8
+ prince_of_wales_feathers       1.00      1.00      1.00         8
+        purple_coneflower       1.00      1.00      1.00         8
+               red_ginger       1.00      1.00      1.00         8
+                     rose       1.00      1.00      1.00         8
+     ruby-lipped_cattleya       1.00      1.00      1.00         8
+               siam_tulip       0.89      1.00      0.94         8
+               silverbush       1.00      1.00      1.00         8
+               snapdragon       0.89      1.00      0.94         8
+            spear_thistle       1.00      1.00      1.00         8
+            spring_crocus       1.00      0.88      0.93         8
+         stemless_gentian       1.00      1.00      1.00         8
+                sunflower       1.00      1.00      1.00         8
+                sweet_pea       0.67      0.75      0.71         8
+            sweet_william       1.00      0.88      0.93         8
+               sword_lily       1.00      1.00      1.00         8
+              thorn_apple       1.00      1.00      1.00         8
+               tiger_lily       1.00      1.00      1.00         8
+                toad_lily       1.00      1.00      1.00         8
+              tree_mallow       1.00      1.00      1.00         8
+               tree_poppy       1.00      1.00      1.00         8
+          trumpet_creeper       1.00      0.88      0.93         8
+               wallflower       0.83      0.62      0.71         8
+               water_lily       1.00      1.00      1.00         8
+               watercress       1.00      1.00      1.00         8
+               wild_pansy       1.00      1.00      1.00         8
+               windflower       1.00      0.88      0.93         8
+              yellow_iris       1.00      1.00      1.00         8
+
+                 accuracy                           0.96       816
+                macro avg       0.96      0.96      0.96       816
+             weighted avg       0.96      0.96      0.96       816

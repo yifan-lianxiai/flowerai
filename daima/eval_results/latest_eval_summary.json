@@ -1,0 +1,74 @@
+{
+  "model": "D:\\Flowerai\\daima\\flower_model_2k.h5",
+  "dataset": "D:\\Flowerai\\daima\\dataset_2k\\test",
+  "preprocess": "efficientnet",
+  "timestamp": "2026-05-17 07:24:38",
+  "total_samples": 816,
+  "num_classes": 102,
+  "test_loss": 1.25960469,
+  "test_keras_acc": 0.95833331,
+  "top1_acc": 0.958333,
+  "top3_acc": 0.990196,
+  "top5_acc": 0.993873,
+  "macro_precision": 0.964068,
+  "macro_recall": 0.958333,
+  "macro_f1": 0.957825,
+  "weighted_precision": 0.964068,
+  "weighted_recall": 0.958333,
+  "weighted_f1": 0.957825,
+  "worst_n_mean_acc": 0.75,
+  "confusion_matrix_npy": "D:\\Flowerai\\daima\\eval_results\\confusion_matrix_20260517_072254.npy",
+  "confusion_matrix_png": "D:\\Flowerai\\daima\\eval_results\\confusion_matrix_normalized_20260517_072254.png",
+  "worst_classes": [
+    {
+      "en": "garden_phlox",
+      "cn": "天蓝绣球",
+      "acc": 0.5
+    },
+    {
+      "en": "cyclamen",
+      "cn": "仙客来",
+      "acc": 0.625
+    },
+    {
+      "en": "wallflower",
+      "cn": "桂竹香",
+      "acc": 0.625
+    },
+    {
+      "en": "canna_lily",
+      "cn": "美人蕉",
+      "acc": 0.75
+    },
+    {
+      "en": "peruvian_lily",
+      "cn": "六出花",
+      "acc": 0.75
+    },
+    {
+      "en": "sweet_pea",
+      "cn": "香豌豆",
+      "acc": 0.75
+    },
+    {
+      "en": "canterbury_bells",
+      "cn": "风铃草",
+      "acc": 0.875
+    },
+    {
+      "en": "azalea",
+      "cn": "杜鹃花",
+      "acc": 0.875
+    },
+    {
+      "en": "columbine",
+      "cn": "耧斗菜",
+      "acc": 0.875
+    },
+    {
+      "en": "lenten_rose",
+      "cn": "圣诞玫瑰",
+      "acc": 0.875
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 虚拟环境（体积大，不要上传）
+.venv/
+venv/
+env/
+
+# IDE / 工具
+.idea/
+.vscode/
+.claude/
+*.spec.bak
+
+# 数据集与原始图片（体积大，建议不上传或改用网盘/LFS）
+raw_flowers_102/
+daima/dataset_2k/
+daima/augmented_flowers_2k/
+
+# 模型权重（flower_model_2k.h5 约 106MB，超过 GitHub 单文件 100MB 限制）
+daima/flower_model_2k.h5
+daima/flower_model_2k_flowernet.h5
+daima/flower_model_*.h5
+
+# 训练/评估大文件（可选保留小 JSON/CSV）
+daima/eval_results/*.npy
+daima/eval_results/*.png
+daima/runs/
+
+# 论文提取临时文件
+daima/_thesis_extract.txt
+daima/_gen_*.py
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 敏感信息
+.env
+*.key
+credentials.json
